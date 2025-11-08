@@ -1,0 +1,29 @@
+# RAG System Requirements
+
+# Vector Database
+chromadb>=0.4.22
+
+# Embeddings
+sentence-transformers>=2.3.1
+
+# LangChain Framework
+langchain>=0.1.0
+langchain-community>=0.0.13
+langchain-openai>=0.0.5
+
+# Document Processing
+tiktoken>=0.5.2
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+
+# Web Interface
+streamlit>=1.31.0
+
+# Optional: For OpenAI API (if using GPT models)
+openai>=1.12.0
+
+# Optional: For local LLMs via Ollama
+# ollama>=0.1.0
